@@ -10,7 +10,7 @@
 ## 🇫🇷 Français
 
 ### Laboratoire 1 : conception de cellules standards (Cadence Virtuoso)
-📄 [Rapport du laboratoire (PDF)](lab1-cellules-standards/Rapport_Lab1_8304_Groupe1.pdf)
+📄 [Rapport du laboratoire (PDF)](lab1-cellules-standards/Rapport_Lab1_8304_Groupe1.pdf) · 📦 [Bibliothèque Virtuoso (ZIP)](lab1-cellules-standards/ele8304_lib_groupe1.zip)
 
 Conception de trois cellules en technologie **GPDK 45 nm** (VDD = 1 V) : un inverseur, une porte NOR à trois entrées et un démultiplexeur 1 vers 2 construit à partir des deux premières.
 
@@ -32,10 +32,13 @@ Flot physique d'un cœur de processeur RISC-V : floorplan, placement, arbre d'ho
 
 ### Contenu du dépôt
 ```
-lab1-cellules-standards/   Rapport du Labo 1 (PDF)
-lab2-riscv-innovus/        Rapport du Labo 2 (à venir)
+lab1-cellules-standards/
+  Rapport_Lab1_8304_Groupe1.pdf   Rapport du Labo 1
+  ele8304_lib_groupe1.zip         Bibliothèque Virtuoso : cellules INV, NOR, Demux
+                                  (schematic, symbol, layout, av_extracted) et bancs d'essai
+lab2-riscv-innovus/               Rapport du Labo 2 (à venir)
 ```
-Seuls les rapports sont publiés. Les fichiers de la technologie (PDK) sont sous licence et ne peuvent pas être partagés.
+La bibliothèque contient uniquement nos propres cellules. Les fichiers de la technologie gpdk045 (PDK) sont sous licence et ne sont pas inclus : il faut y avoir accès pour ouvrir les vues dans Virtuoso.
 
 ---
 
@@ -44,7 +47,7 @@ Seuls les rapports sont publiés. Les fichiers de la technologie (PDK) sont sous
 > Academic labs, ELE8304 course (Very Large Scale Integrated Circuits), Polytechnique Montréal (Fall 2026). Done in pair with Angelo Ouedraogo
 
 ### Lab 1: standard cell design (Cadence Virtuoso)
-📄 [Lab report (PDF, in French)](lab1-cellules-standards/Rapport_Lab1_8304_Groupe1.pdf)
+📄 [Lab report (PDF, in French)](lab1-cellules-standards/Rapport_Lab1_8304_Groupe1.pdf) · 📦 [Virtuoso library (ZIP)](lab1-cellules-standards/ele8304_lib_groupe1.zip)
 
 Design of three cells in **GPDK 45 nm** technology (VDD = 1 V): an inverter, a 3-input NOR gate and a 1-to-2 demultiplexer built from the first two.
 
@@ -64,4 +67,4 @@ Design of three cells in **GPDK 45 nm** technology (VDD = 1 V): an inverter, a 3
 ### Lab 2: place-and-route of a RISC-V core (Cadence Innovus)
 Physical design flow of a RISC-V processor core: floorplan, placement, clock tree, routing and timing analysis. The report will be added soon.
 
-Only reports are published. The technology files (PDK) are licensed and cannot be shared.
+The library contains only our own cells. The gpdk045 technology files (PDK) are licensed and not included: access to them is needed to open the views in Virtuoso.
